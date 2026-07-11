@@ -2,6 +2,10 @@
 
 一个只在本机运行的原生 macOS 番茄时钟。支持键盘活动自动开始、工作/休息时长设置、置顶完成弹框、菜单栏操作、短促音效和纯文本事件日志。
 
+## 产品界面
+
+![番茄主界面](docs/images/fanqie-main.jpeg)
+
 ## 运行
 
 需要 macOS 13 或更高版本以及 Xcode Command Line Tools。
